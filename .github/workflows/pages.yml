@@ -15,10 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  upload:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -36,6 +33,37 @@ jobs:
           path: docs
           include-hidden-files: true
 
+  # deploy-pages lists artifacts as soon as it starts. In the same job as the
+  # upload, that list is often still empty (actions/deploy-pages#451) even
+  # though the run summary shows the github-pages artifact. A later job, with
+  # retries, sees it once the artifact service has caught up.
+  deploy:
+    needs: upload
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy_1.outputs.page_url || steps.deploy_2.outputs.page_url || steps.deploy_3.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
-        id: deployment
+        id: deploy_1
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait for the artifact list to catch up
+        if: steps.deploy_1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deploy_2
+        if: steps.deploy_1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait longer for the artifact list to catch up
+        if: steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        run: sleep 40
+
+      - name: Deploy to GitHub Pages (second retry)
+        id: deploy_3
+        if: steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
         uses: actions/deploy-pages@v5
