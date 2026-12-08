@@ -1,0 +1,60 @@
+{
+  "name": "Low Minimum Wholesale",
+  "tagline": "Wholesale suppliers you can actually start with, for boutiques, gift shops and Etsy sellers.",
+  "base_url": "https://ixpco-sys.github.io/low-minimum-wholesale",
+  "updated_note": "Terms read on each supplier's own wholesale page and dated.",
+  "categories": [
+    {
+      "slug": "candles",
+      "title": "Candles & home fragrance",
+      "hub_title": "Wholesale Candle & Fragrance Suppliers",
+      "description": "Wholesale candle, room spray and wax melt suppliers that sell to small shops, with the minimums and terms read from each supplier's own page.",
+      "intro": "Candles are one of the easiest things to start stocking: small footprint, steady giftable demand, and a lot of makers who sell wholesale at low minimums. These guides list who sells to small shops, what their opening and reorder minimums are, and the ordering rules that matter."
+    }
+  ],
+  "planned_categories": ["Bath & body", "Stationery & greeting cards", "Jewelry & accessories", "Kitchen & home goods"],
+  "pages": [
+    {
+      "slug": "candles/low-minimum-wholesale-candle-suppliers",
+      "kind": "guide",
+      "category": "candles",
+      "title": "Low-Minimum Wholesale Candle Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale candle suppliers with low minimums",
+      "description": "Nine candle makers that sell wholesale to small shops, from $30 to $150 opening orders, with minimums and terms read on each supplier's page (Dec 2026).",
+      "summary": "Opening and reorder minimums, payment terms and resale rules for nine candle suppliers, plus Paddywax as a higher-minimum reference.",
+      "query": "wholesale candle suppliers low minimum",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "affiliate": [],
+      "items": [
+        {"name": "Embery Candles", "url": "https://emberycandles.com/pages/wholesale"},
+        {"name": "Big Dipper Wax Works", "url": "https://www.faire.com/brand/b_thcq7n2zrb"},
+        {"name": "Almanac Supply Co.", "url": "https://almanacsupplyco.com/pages/wholesale"},
+        {"name": "Prosperity Candle", "url": "https://wholesale.prosperitycandle.com/pages/wholesale-questions"},
+        {"name": "Commonwealth Candle", "url": "https://www.commonwealthcandle.com/pages/wholesale-terms-conditions"},
+        {"name": "Cornell Candle Co.", "url": "https://cornellcandleco.com/pages/wholesale-terms-and-ordering-guide"},
+        {"name": "Candlelish", "url": "https://www.candlelish.com/wholesale"},
+        {"name": "Cedar Crate Market", "url": "https://www.cedarcrate.com/pages/wholesale-candles"},
+        {"name": "Calyan Wax Co.", "url": "https://www.calyanwaxco.com/pages/wholesale"}
+      ]
+    },
+    {
+      "slug": "about",
+      "kind": "static",
+      "title": "About & How We Check Suppliers | Low Minimum Wholesale",
+      "h1": "About this site and how suppliers are checked",
+      "description": "How Low Minimum Wholesale reads supplier terms on the supplier's own site, dates every fact, and handles affiliate links and corrections.",
+      "published": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
+      "slug": "affiliate-disclosure",
+      "kind": "static",
+      "title": "Affiliate Disclosure | Low Minimum Wholesale",
+      "h1": "Affiliate disclosure",
+      "description": "How Low Minimum Wholesale may earn money from referral links, which pages carry them, and why that does not change what we list.",
+      "published": "2026-12-08",
+      "updated": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ixpco-sys.github.io/low-minimum-wholesale/sitemap.xml
