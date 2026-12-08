@@ -48,6 +48,7 @@ def layout(title, desc, path, body, schema="", crumbs=None, noindex=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="Afol_Tfkm4VepsTwGd1rq9ayEe6vDJDhjRHgoZbLcc4">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {canon}{robots}<meta property="og:type" content="website">
