@@ -36,7 +36,7 @@ def breadcrumb(trail):  # [(name, path)]
 
 def layout(title, desc, path, body, schema="", crumbs=None, noindex=False):
     nav = "".join(f'<a href="{href(h)}">{e(t)}</a>' for t, h in
-                  [("Candles", "candles/"), ("About", "about/"), ("Disclosure", "affiliate-disclosure/")])
+                  [("Candles", "candles/"), ("Marketplaces", "marketplaces/"), ("About", "about/"), ("Disclosure", "affiliate-disclosure/")])
     crumb_html = ""
     if crumbs:
         parts = [f'<a href="{href(p)}">{e(n)}</a>' for n, p in crumbs[:-1]] + [e(crumbs[-1][0])]

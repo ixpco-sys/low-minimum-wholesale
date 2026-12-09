@@ -10,6 +10,13 @@
       "hub_title": "Wholesale Candle & Fragrance Suppliers",
       "description": "Wholesale candle, room spray and wax melt suppliers that sell to small shops, with the minimums and terms read from each supplier's own page.",
       "intro": "Candles are one of the easiest things to start stocking: small footprint, steady giftable demand, and a lot of makers who sell wholesale at low minimums. These guides list who sells to small shops, what their opening and reorder minimums are, and the ordering rules that matter."
+    },
+    {
+      "slug": "marketplaces",
+      "title": "Wholesale marketplaces",
+      "hub_title": "Wholesale Marketplaces for Small Retailers",
+      "description": "Online wholesale marketplaces for small shops, with brand minimums, payment terms and shipping rules read from each marketplace's own pages.",
+      "intro": "A wholesale marketplace lets a small shop buy from many brands with one account and one checkout. Most leave the order minimum to each brand, so the differences are in who gets approved, payment terms, free-shipping thresholds and resale rules. These guides compare them using each marketplace's own pages, dated."
     }
   ],
   "planned_categories": ["Bath & body", "Stationery & greeting cards", "Jewelry & accessories", "Kitchen & home goods"],
@@ -36,6 +43,25 @@
         {"name": "Candlelish", "url": "https://www.candlelish.com/wholesale"},
         {"name": "Cedar Crate Market", "url": "https://www.cedarcrate.com/pages/wholesale-candles"},
         {"name": "Calyan Wax Co.", "url": "https://www.calyanwaxco.com/pages/wholesale"}
+      ]
+    },
+    {
+      "slug": "marketplaces/wholesale-marketplaces-like-faire",
+      "kind": "guide",
+      "category": "marketplaces",
+      "title": "Wholesale Marketplaces Like Faire: Minimums & Terms (Dec 2026)",
+      "h1": "Wholesale marketplaces like Faire for small retailers",
+      "description": "Faire, Creoate, IndieMe and FashionGo compared: brand minimums, net terms, free-shipping thresholds and Etsy/Amazon resale rules, read Dec 8, 2026.",
+      "summary": "Order minimums, payment terms, free-shipping thresholds, returns and who can buy on Faire, Creoate, IndieMe and FashionGo.",
+      "query": "wholesale marketplaces like faire",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "affiliate": [],
+      "items": [
+        {"name": "Faire", "url": "https://www.faire.com/support/articles/360016302912"},
+        {"name": "Creoate", "url": "https://www.creoate.com/u/terms-of-service/"},
+        {"name": "IndieMe", "url": "https://www.indieme.com/buyer_qualifications"},
+        {"name": "FashionGo", "url": "https://www.fashiongo.net/CustomerService/fashiongo-free-shipping"}
       ]
     },
     {
