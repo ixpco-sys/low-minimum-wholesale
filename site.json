@@ -17,9 +17,20 @@
       "hub_title": "Wholesale Marketplaces for Small Retailers",
       "description": "Online wholesale marketplaces for small shops, with brand minimums, payment terms and shipping rules read from each marketplace's own pages.",
       "intro": "A wholesale marketplace lets a small shop buy from many brands with one account and one checkout. Most leave the order minimum to each brand, so the differences are in who gets approved, payment terms, free-shipping thresholds and resale rules. These guides compare them using each marketplace's own pages, dated."
+    },
+    {
+      "slug": "stationery",
+      "title": "Stationery & greeting cards",
+      "hub_title": "Wholesale Greeting Card Suppliers",
+      "description": "Greeting card publishers that sell wholesale to small shops, with opening, reorder and per-design minimums read from each publisher's own page.",
+      "intro": "Cards are cheap to stock, small, and sell all year, and many independent publishers sell direct to small shops. Cards come with two minimums: one for the whole order and one per design. These guides list both, plus payment and resale rules, from each publisher's own page, dated."
     }
   ],
-  "planned_categories": ["Bath & body", "Stationery & greeting cards", "Jewelry & accessories", "Kitchen & home goods"],
+  "planned_categories": [
+    "Bath & body",
+    "Jewelry & accessories",
+    "Kitchen & home goods"
+  ],
   "pages": [
     {
       "slug": "candles/low-minimum-wholesale-candle-suppliers",
@@ -34,15 +45,42 @@
       "updated": "2026-12-08",
       "affiliate": [],
       "items": [
-        {"name": "Embery Candles", "url": "https://emberycandles.com/pages/wholesale"},
-        {"name": "Big Dipper Wax Works", "url": "https://www.faire.com/brand/b_thcq7n2zrb"},
-        {"name": "Almanac Supply Co.", "url": "https://almanacsupplyco.com/pages/wholesale"},
-        {"name": "Prosperity Candle", "url": "https://wholesale.prosperitycandle.com/pages/wholesale-questions"},
-        {"name": "Commonwealth Candle", "url": "https://www.commonwealthcandle.com/pages/wholesale-terms-conditions"},
-        {"name": "Cornell Candle Co.", "url": "https://cornellcandleco.com/pages/wholesale-terms-and-ordering-guide"},
-        {"name": "Candlelish", "url": "https://www.candlelish.com/wholesale"},
-        {"name": "Cedar Crate Market", "url": "https://www.cedarcrate.com/pages/wholesale-candles"},
-        {"name": "Calyan Wax Co.", "url": "https://www.calyanwaxco.com/pages/wholesale"}
+        {
+          "name": "Embery Candles",
+          "url": "https://emberycandles.com/pages/wholesale"
+        },
+        {
+          "name": "Big Dipper Wax Works",
+          "url": "https://www.faire.com/brand/b_thcq7n2zrb"
+        },
+        {
+          "name": "Almanac Supply Co.",
+          "url": "https://almanacsupplyco.com/pages/wholesale"
+        },
+        {
+          "name": "Prosperity Candle",
+          "url": "https://wholesale.prosperitycandle.com/pages/wholesale-questions"
+        },
+        {
+          "name": "Commonwealth Candle",
+          "url": "https://www.commonwealthcandle.com/pages/wholesale-terms-conditions"
+        },
+        {
+          "name": "Cornell Candle Co.",
+          "url": "https://cornellcandleco.com/pages/wholesale-terms-and-ordering-guide"
+        },
+        {
+          "name": "Candlelish",
+          "url": "https://www.candlelish.com/wholesale"
+        },
+        {
+          "name": "Cedar Crate Market",
+          "url": "https://www.cedarcrate.com/pages/wholesale-candles"
+        },
+        {
+          "name": "Calyan Wax Co.",
+          "url": "https://www.calyanwaxco.com/pages/wholesale"
+        }
       ]
     },
     {
@@ -58,10 +96,22 @@
       "updated": "2026-12-08",
       "affiliate": [],
       "items": [
-        {"name": "Faire", "url": "https://www.faire.com/support/articles/360016302912"},
-        {"name": "Creoate", "url": "https://www.creoate.com/u/terms-of-service/"},
-        {"name": "IndieMe", "url": "https://www.indieme.com/buyer_qualifications"},
-        {"name": "FashionGo", "url": "https://www.fashiongo.net/CustomerService/fashiongo-free-shipping"}
+        {
+          "name": "Faire",
+          "url": "https://www.faire.com/support/articles/360016302912"
+        },
+        {
+          "name": "Creoate",
+          "url": "https://www.creoate.com/u/terms-of-service/"
+        },
+        {
+          "name": "IndieMe",
+          "url": "https://www.indieme.com/buyer_qualifications"
+        },
+        {
+          "name": "FashionGo",
+          "url": "https://www.fashiongo.net/CustomerService/fashiongo-free-shipping"
+        }
       ]
     },
     {
@@ -81,6 +131,57 @@
       "description": "How Low Minimum Wholesale may earn money from referral links, which pages carry them, and why that does not change what we list.",
       "published": "2026-12-08",
       "updated": "2026-12-08"
+    },
+    {
+      "slug": "stationery/low-minimum-wholesale-greeting-cards",
+      "kind": "guide",
+      "category": "stationery",
+      "title": "Low-Minimum Wholesale Greeting Cards (Terms Checked Dec 2026)",
+      "h1": "Wholesale greeting card suppliers with low minimums",
+      "description": "Eight card publishers that sell wholesale to small shops, $75 to $150 opening orders, with per-design minimums and terms read on each publisher's page.",
+      "summary": "Opening, reorder and per-design minimums plus payment terms for eight card publishers, with a $250 reference.",
+      "query": "wholesale greeting cards low minimum",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Easyhand Goods Co.",
+          "url": "https://www.easyhandgoods.com/pages/wholesale"
+        },
+        {
+          "name": "The Noble Paperie",
+          "url": "https://www.thenoblepaperie.com/wholesale"
+        },
+        {
+          "name": "Cozyville",
+          "url": "https://cozyville.shop/pages/wholesale"
+        },
+        {
+          "name": "Cute Asian Cards",
+          "url": "https://cuteasiancards.com/pages/wholesale"
+        },
+        {
+          "name": "Sarah Angst Art",
+          "url": "https://sarahangst.com/pages/wholesale-for-retailers"
+        },
+        {
+          "name": "Spacepig Press",
+          "url": "https://spacepigpress.com/pages/wholesale-terms"
+        },
+        {
+          "name": "Huckleberry Letterpress Co.",
+          "url": "https://www.huckleberry-press.com/wholesale"
+        },
+        {
+          "name": "O.O.M.F. Creative",
+          "url": "https://oomfcreative.com/pages/wholesale-terms-and-conditions"
+        },
+        {
+          "name": "Talking Out Of Turn",
+          "url": "https://talkingoutofturnwholesale.com/pages/terms-amp-conditions"
+        }
+      ]
     }
   ]
 }

@@ -6,7 +6,8 @@ One row per published page. Newest at the bottom. "Affiliate links" = URLs of af
 |------|-----|--------------|-----------------|
 | 2026-12-08 | https://ixpco-sys.github.io/low-minimum-wholesale/candles/low-minimum-wholesale-candle-suppliers/ | wholesale candle suppliers low minimum | none |
 | 2026-12-08 | https://ixpco-sys.github.io/low-minimum-wholesale/marketplaces/wholesale-marketplaces-like-faire/ | wholesale marketplaces like faire | none |
+| 2026-12-09 | https://ixpco-sys.github.io/low-minimum-wholesale/stationery/low-minimum-wholesale-greeting-cards/ | wholesale greeting cards low minimum | none |
 
-Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08).
+Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08); `/stationery/` hub (2026-12-09).
 
 Live base URL: https://ixpco-sys.github.io/low-minimum-wholesale (site.json `base_url`).
