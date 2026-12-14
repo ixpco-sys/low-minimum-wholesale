@@ -24,10 +24,16 @@
       "hub_title": "Wholesale Greeting Card Suppliers",
       "description": "Greeting card publishers that sell wholesale to small shops, with opening, reorder and per-design minimums read from each publisher's own page.",
       "intro": "Cards are cheap to stock, small, and sell all year, and many independent publishers sell direct to small shops. Cards come with two minimums: one for the whole order and one per design. These guides list both, plus payment and resale rules, from each publisher's own page, dated."
+    },
+    {
+      "slug": "bath-body",
+      "title": "Bath & body",
+      "hub_title": "Wholesale Bath & Body Suppliers",
+      "description": "Soap, lotion and bath product makers that sell wholesale to small shops, with opening and reorder minimums read from each maker's own page.",
+      "intro": "Soap and body care sell steadily, gift well and take little shelf space, and many small makers sell direct to shops. These guides list who sells to small retailers, their opening and reorder minimums, per-item rules and resale policies, all read from each maker's own page and dated. They cover ordering terms only, not product claims."
     }
   ],
   "planned_categories": [
-    "Bath & body",
     "Jewelry & accessories",
     "Kitchen & home goods"
   ],
@@ -180,6 +186,65 @@
         {
           "name": "Talking Out Of Turn",
           "url": "https://talkingoutofturnwholesale.com/pages/terms-amp-conditions"
+        }
+      ]
+    },
+    {
+      "slug": "bath-body/low-minimum-wholesale-bath-body-suppliers",
+      "kind": "guide",
+      "category": "bath-body",
+      "title": "Low-Minimum Wholesale Bath & Body Suppliers (Dec 2026)",
+      "h1": "Wholesale bath and body suppliers with low minimums",
+      "description": "Ten soap and body care makers that sell wholesale to small shops, $100 to $250 opening orders, with terms read on each maker's own page (Dec 13, 2026).",
+      "summary": "Opening and reorder minimums, payment terms, per-item rules and resale policies for ten soap and body care makers, plus a $300 reference.",
+      "query": "wholesale bath and body products low minimum",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Lather and Soul Skincare",
+          "url": "https://www.latherandsoul.com/pages/wholesalepolicy"
+        },
+        {
+          "name": "Whitetail Lane Farm",
+          "url": "https://www.goatmilksoaper.com/pages/wholesale-goat-milk-soap"
+        },
+        {
+          "name": "Farmer's Body",
+          "url": "https://farmersbody.com/pages/wholesale"
+        },
+        {
+          "name": "KoKo Beauty Essentials",
+          "url": "https://kokobeautyessentials.com/pages/wholesale-customer-information"
+        },
+        {
+          "name": "SoulDeo Naturals",
+          "url": "https://souldeo.com/pages/wholesale-requirements"
+        },
+        {
+          "name": "Sea Spray Soap",
+          "url": "https://seaspraysoap.com/pages/wholesale"
+        },
+        {
+          "name": "Fern Garden",
+          "url": "https://ferngardensoaps.com/pages/wholesale-terms-conditions"
+        },
+        {
+          "name": "Honey Sweetie Acres",
+          "url": "https://honeysweetieacres.com/wholesale-goat-milk-soap/"
+        },
+        {
+          "name": "Bar & Bar Soap Co.",
+          "url": "https://barandbarsoapco.com/pages/wholesale-inquiries"
+        },
+        {
+          "name": "The Sudsy Soapery",
+          "url": "https://sudsysoapery.com/pages/wholesale-become-a-sudsy-soapery-natural-products-wholesale-partner"
+        },
+        {
+          "name": "Molly's Apothecary",
+          "url": "https://mollysapothecary.com/pages/wholesale"
         }
       ]
     }
