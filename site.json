@@ -31,10 +31,16 @@
       "hub_title": "Wholesale Bath & Body Suppliers",
       "description": "Soap, lotion and bath product makers that sell wholesale to small shops, with opening and reorder minimums read from each maker's own page.",
       "intro": "Soap and body care sell steadily, gift well and take little shelf space, and many small makers sell direct to shops. These guides list who sells to small retailers, their opening and reorder minimums, per-item rules and resale policies, all read from each maker's own page and dated. They cover ordering terms only, not product claims."
+    },
+    {
+      "slug": "jewelry",
+      "title": "Jewelry & accessories",
+      "hub_title": "Wholesale Jewelry & Accessories Suppliers",
+      "description": "Wholesale jewelry and accessories suppliers that sell to small boutiques, with opening and reorder minimums read from each supplier's own page.",
+      "intro": "Jewelry is small, light, giftable and easy to test a piece at a time, and several U.S. wholesalers sell to small shops with no minimum or a low one. These guides list who sells to small retailers, their opening and reorder minimums, what resale documents they ask for, and their payment, shipping and return rules, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [
-    "Jewelry & accessories",
     "Kitchen & home goods"
   ],
   "pages": [
@@ -245,6 +251,49 @@
         {
           "name": "Molly's Apothecary",
           "url": "https://mollysapothecary.com/pages/wholesale"
+        }
+      ]
+    },
+    {
+      "slug": "jewelry/low-minimum-wholesale-jewelry-suppliers",
+      "kind": "guide",
+      "category": "jewelry",
+      "title": "Low-Minimum Wholesale Jewelry Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale jewelry suppliers with low minimums",
+      "description": "Seven jewelry wholesalers that sell to small boutiques, from no minimum to $300 opening orders, with terms read on each supplier's own page (Dec 14, 2026).",
+      "summary": "Opening and reorder minimums, resale-certificate rules, payment terms, shipping and returns for seven jewelry and accessories suppliers.",
+      "query": "wholesale jewelry suppliers low minimum",
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Good Feelings",
+          "url": "https://egoodfeelings.com/pages/faq"
+        },
+        {
+          "name": "Fame Accessories",
+          "url": "https://www.fameaccessories.com/company/faq"
+        },
+        {
+          "name": "Blue Apple Imports",
+          "url": "https://blueappleimports.com/"
+        },
+        {
+          "name": "JOIA Accessory",
+          "url": "https://www.joiaaccessory.com/SiteInfo/FAQ"
+        },
+        {
+          "name": "Trendy Wholesale",
+          "url": "https://www.trendywholesale.com/wholesale-jewelry-for-boutiques"
+        },
+        {
+          "name": "ZENZII",
+          "url": "https://zenziiwholesale.com/pages/faq"
+        },
+        {
+          "name": "Pura Vida",
+          "url": "https://www.puravidabracelets.com/pages/wholesale"
         }
       ]
     }
