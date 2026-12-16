@@ -38,6 +38,13 @@
       "hub_title": "Wholesale Jewelry & Accessories Suppliers",
       "description": "Wholesale jewelry and accessories suppliers that sell to small boutiques, with opening and reorder minimums read from each supplier's own page.",
       "intro": "Jewelry is small, light, giftable and easy to test a piece at a time, and several U.S. wholesalers sell to small shops with no minimum or a low one. These guides list who sells to small retailers, their opening and reorder minimums, what resale documents they ask for, and their payment, shipping and return rules, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "home-decor",
+      "title": "Home decor",
+      "hub_title": "Wholesale Home Decor Suppliers",
+      "description": "Home decor wholesalers that sell to small shops, from no-minimum wall art to $500 catalog houses, with minimums and terms read from each supplier's own page.",
+      "intro": "Home decor fills a shop's walls and shelves and sells all year, and plenty of makers and importers sell to small stores. These guides list who sells to small retailers, their opening and reorder minimums, freight and truck-ship rules, resale documents, and payment, shipping and return terms, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [
@@ -294,6 +301,49 @@
         {
           "name": "Pura Vida",
           "url": "https://www.puravidabracelets.com/pages/wholesale"
+        }
+      ]
+    },
+    {
+      "slug": "home-decor/low-minimum-wholesale-home-decor-suppliers",
+      "kind": "guide",
+      "category": "home-decor",
+      "title": "Low-Minimum Wholesale Home Decor Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale home decor suppliers with low minimums",
+      "description": "Seven home decor wholesalers for small shops, from no minimum to $500 opening orders, with terms read on each supplier's own page (Dec 15, 2026).",
+      "summary": "Opening and reorder minimums, freight rules, resale documents, payment terms, shipping and returns for seven home decor suppliers.",
+      "query": "wholesale home decor suppliers low minimum",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Hangout Home",
+          "url": "https://hangouthome.com/pages/wholesale"
+        },
+        {
+          "name": "Ready2HangArt",
+          "url": "https://ready2hangart.com/pages/trade-program"
+        },
+        {
+          "name": "Southern Decorative",
+          "url": "https://www.southerndecorative.com/pages/wholesale-1"
+        },
+        {
+          "name": "Iron & Blossom",
+          "url": "https://ironandblossom.com/pages/trade-showroom"
+        },
+        {
+          "name": "Primitives by Kathy",
+          "url": "https://www.primitivesbykathy.com/wholesale-ordering-info/"
+        },
+        {
+          "name": "Creative Co-op",
+          "url": "https://www.creativecoop.com/en/faqs/"
+        },
+        {
+          "name": "Ragon House",
+          "url": "https://ragonhouse.com/pages/become-a-customer/order-information.html"
         }
       ]
     }
