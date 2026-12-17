@@ -45,11 +45,16 @@
       "hub_title": "Wholesale Home Decor Suppliers",
       "description": "Home decor wholesalers that sell to small shops, from no-minimum wall art to $500 catalog houses, with minimums and terms read from each supplier's own page.",
       "intro": "Home decor fills a shop's walls and shelves and sells all year, and plenty of makers and importers sell to small stores. These guides list who sells to small retailers, their opening and reorder minimums, freight and truck-ship rules, resale documents, and payment, shipping and return terms, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "kitchen",
+      "title": "Kitchen",
+      "hub_title": "Wholesale Kitchen & Home Goods Suppliers",
+      "description": "Kitchen and home goods wholesalers that sell to small shops, from no-minimum towels to $350 tabletop houses, with terms read from each supplier's own page.",
+      "intro": "Kitchen tools, towels and tabletop pieces are steady sellers for gift shops and kitchen stores, and many makers sell to small retailers. These guides list who sells to small shops, their opening and reorder minimums, case packs, resale documents, and payment, shipping and return terms, all read from each supplier's own page and dated."
     }
   ],
-  "planned_categories": [
-    "Kitchen & home goods"
-  ],
+  "planned_categories": [],
   "pages": [
     {
       "slug": "candles/low-minimum-wholesale-candle-suppliers",
@@ -344,6 +349,49 @@
         {
           "name": "Ragon House",
           "url": "https://ragonhouse.com/pages/become-a-customer/order-information.html"
+        }
+      ]
+    },
+    {
+      "slug": "kitchen/low-minimum-wholesale-kitchen-suppliers",
+      "kind": "guide",
+      "category": "kitchen",
+      "title": "Low-Minimum Wholesale Kitchen Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale kitchen and home goods suppliers with low minimums",
+      "description": "Seven kitchen and home goods wholesalers for small shops, from no minimum to $350 opening orders, with terms read on each supplier's own page (Dec 16, 2026).",
+      "summary": "Opening and reorder minimums, case packs, resale documents, payment terms, shipping and returns for seven kitchen and home goods suppliers.",
+      "query": "wholesale kitchen suppliers low minimum",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Mary's Kitchen Towels",
+          "url": "https://www.floursacktowels.com/pages/wholesale-cotton-goods-supplier-marys-kitchen-towels"
+        },
+        {
+          "name": "Bee's Wrap",
+          "url": "https://www.beeswrap.com/pages/wholesale"
+        },
+        {
+          "name": "Talisman Designs",
+          "url": "https://www.talismandesigns.com/pages/wholesale-terms"
+        },
+        {
+          "name": "Lollygag",
+          "url": "https://lollygag.co/pages/swedish-dishcloth-wholesale"
+        },
+        {
+          "name": "Jonathan's Spoons",
+          "url": "https://woodspoon.com/wholesale-policies/"
+        },
+        {
+          "name": "Design Imports (DII)",
+          "url": "https://www.designimports.com/pages/faq"
+        },
+        {
+          "name": "tag",
+          "url": "https://www.tagltd.com/policies/terms-of-service"
         }
       ]
     }
