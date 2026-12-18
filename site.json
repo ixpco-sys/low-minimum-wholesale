@@ -52,6 +52,13 @@
       "hub_title": "Wholesale Kitchen & Home Goods Suppliers",
       "description": "Kitchen and home goods wholesalers that sell to small shops, from no-minimum towels to $350 tabletop houses, with terms read from each supplier's own page.",
       "intro": "Kitchen tools, towels and tabletop pieces are steady sellers for gift shops and kitchen stores, and many makers sell to small retailers. These guides list who sells to small shops, their opening and reorder minimums, case packs, resale documents, and payment, shipping and return terms, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "pet",
+      "title": "Pet supplies",
+      "hub_title": "Wholesale Pet Supplies & Accessories",
+      "description": "Wholesale dog collars, treats, toys and pet apparel suppliers that sell to small shops, with minimums and terms read from each supplier's own page.",
+      "intro": "Pet accessories, toys and treats are steady repeat-purchase categories for gift shops and pet boutiques, and several U.S. makers sell direct at low minimums. These guides list opening and reorder minimums, case-pack rules, marketplace restrictions and shipping terms, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -392,6 +399,49 @@
         {
           "name": "tag",
           "url": "https://www.tagltd.com/policies/terms-of-service"
+        }
+      ]
+    },
+    {
+      "slug": "pet/low-minimum-wholesale-pet-suppliers",
+      "kind": "guide",
+      "category": "pet",
+      "title": "Low-Minimum Wholesale Pet Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale pet suppliers with low minimums",
+      "description": "Seven pet supply wholesalers for small shops, from no minimum to $350 opening orders, with terms read on each supplier's own page (Dec 17, 2026).",
+      "summary": "Opening and reorder minimums, case packs, marketplace restrictions, payment terms, shipping and returns for seven pet supply suppliers.",
+      "query": "wholesale pet supplies low minimum",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Yellow Snow Dog Gear",
+          "url": "https://www.yellowsnowdoggear.com/pages/wholesale"
+        },
+        {
+          "name": "JoJo Modern Pets",
+          "url": "https://jojomodernpets.com/"
+        },
+        {
+          "name": "Farm to Pet",
+          "url": "https://farmtopettreats.com/pages/wholesale"
+        },
+        {
+          "name": "Dog Mamma's",
+          "url": "https://www.dogmammas.com/pages/wholesale-information"
+        },
+        {
+          "name": "Parisian Pet",
+          "url": "https://wholesale.parisianpet.com/pages/faq"
+        },
+        {
+          "name": "Gooby Wholesale",
+          "url": "https://goobywholesale.com/"
+        },
+        {
+          "name": "Ruff Dawg",
+          "url": "https://ruffdawg.com/wholesale-pet-toys/"
         }
       ]
     }
