@@ -12,7 +12,8 @@ One row per published page. Newest at the bottom. "Affiliate links" = URLs of af
 | 2026-12-15 | https://ixpco-sys.github.io/low-minimum-wholesale/home-decor/low-minimum-wholesale-home-decor-suppliers/ | wholesale home decor suppliers low minimum | none |
 | 2026-12-16 | https://ixpco-sys.github.io/low-minimum-wholesale/kitchen/low-minimum-wholesale-kitchen-suppliers/ | wholesale kitchen suppliers low minimum | none |
 | 2026-12-17 | https://ixpco-sys.github.io/low-minimum-wholesale/pet/low-minimum-wholesale-pet-suppliers/ | wholesale pet supplies low minimum | none |
+| 2026-12-20 | https://ixpco-sys.github.io/low-minimum-wholesale/tea/low-minimum-wholesale-tea-suppliers/ | wholesale tea suppliers low minimum | none |
 
-Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08); `/stationery/` hub (2026-12-09); `/bath-body/` hub (2026-12-13); `/jewelry/` hub (2026-12-14); `/home-decor/` hub (2026-12-15); `/kitchen/` hub (2026-12-16); `/pet/` hub (2026-12-17).
+Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08); `/stationery/` hub (2026-12-09); `/bath-body/` hub (2026-12-13); `/jewelry/` hub (2026-12-14); `/home-decor/` hub (2026-12-15); `/kitchen/` hub (2026-12-16); `/pet/` hub (2026-12-17); `/tea/` hub (2026-12-20).
 
 Live base URL: https://ixpco-sys.github.io/low-minimum-wholesale (site.json `base_url`).

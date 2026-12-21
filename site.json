@@ -59,6 +59,13 @@
       "hub_title": "Wholesale Pet Supplies & Accessories",
       "description": "Wholesale dog collars, treats, toys and pet apparel suppliers that sell to small shops, with minimums and terms read from each supplier's own page.",
       "intro": "Pet accessories, toys and treats are steady repeat-purchase categories for gift shops and pet boutiques, and several U.S. makers sell direct at low minimums. These guides list opening and reorder minimums, case-pack rules, marketplace restrictions and shipping terms, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "tea",
+      "title": "Tea",
+      "hub_title": "Wholesale Tea Suppliers",
+      "description": "Loose-leaf and packaged tea wholesalers that sell to small shops and cafes, with opening and reorder minimums read from each supplier's own page.",
+      "intro": "Specialty tea has a long shelf life, small footprint and steady repeat demand in gift shops, boutiques and cafes. Several U.S. tea blenders and importers sell direct with no order minimum or a low one. These guides list opening and reorder minimums, pack rules, tax ID requirements, payment terms, shipping and marketplace restrictions, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -442,6 +449,53 @@
         {
           "name": "Ruff Dawg",
           "url": "https://ruffdawg.com/wholesale-pet-toys/"
+        }
+      ]
+    },
+    {
+      "slug": "tea/low-minimum-wholesale-tea-suppliers",
+      "kind": "guide",
+      "category": "tea",
+      "title": "Low-Minimum Wholesale Tea Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale tea suppliers with low minimums",
+      "description": "Eight U.S. wholesale tea suppliers for small shops, from no minimum to $300 opening orders, with terms read on each supplier's own page (Dec 20, 2026).",
+      "summary": "Opening and reorder minimums, pack rules, resale restrictions, payment terms, shipping and returns for eight U.S. wholesale tea suppliers.",
+      "query": "wholesale tea suppliers low minimum",
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Nelson's Tea",
+          "url": "https://nelsonstea.com/wholesale/"
+        },
+        {
+          "name": "The Jasmine Pearl Tea Co.",
+          "url": "https://thejasminepearl.com/wholesale-faqs/"
+        },
+        {
+          "name": "TeaSource",
+          "url": "https://www.teasource.com/pages/wholesale"
+        },
+        {
+          "name": "Tea with Tae",
+          "url": "https://www.teawithtae.com/blogs/afternoon-tea/wholesale-faq"
+        },
+        {
+          "name": "The Tea Spot",
+          "url": "https://www.theteaspot.com/collections/wholesale-bulk-tea"
+        },
+        {
+          "name": "Dominion Tea",
+          "url": "https://wholesale.dominiontea.com/faq/"
+        },
+        {
+          "name": "Clipper Ship Tea Company",
+          "url": "https://www.clippershipteaco.com/pages/wholesale-policy"
+        },
+        {
+          "name": "Den's Tea Wholesale",
+          "url": "https://densteawholesale.com/pages/web-wholesale-terms"
         }
       ]
     }
