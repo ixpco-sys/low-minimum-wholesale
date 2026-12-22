@@ -66,6 +66,13 @@
       "hub_title": "Wholesale Tea Suppliers",
       "description": "Loose-leaf and packaged tea wholesalers that sell to small shops and cafes, with opening and reorder minimums read from each supplier's own page.",
       "intro": "Specialty tea has a long shelf life, small footprint and steady repeat demand in gift shops, boutiques and cafes. Several U.S. tea blenders and importers sell direct with no order minimum or a low one. These guides list opening and reorder minimums, pack rules, tax ID requirements, payment terms, shipping and marketplace restrictions, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "coffee",
+      "title": "Coffee",
+      "hub_title": "Wholesale Coffee Suppliers",
+      "description": "U.S. wholesale coffee roasters that sell to small shops, cafes and boutiques, with minimums and terms read from each roaster's own page.",
+      "intro": "Specialty coffee drives repeat visits in cafes, gift shops and local markets, and many U.S. roasters sell wholesale with no minimum or a small 5–10 lb or $150 floor. These guides list opening and reorder minimums, bag sizes, payment terms, turnaround times and shipping rules, all read from each roaster's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -496,6 +503,53 @@
         {
           "name": "Den's Tea Wholesale",
           "url": "https://densteawholesale.com/pages/web-wholesale-terms"
+        }
+      ]
+    },
+    {
+      "slug": "coffee/low-minimum-wholesale-coffee-suppliers",
+      "kind": "guide",
+      "category": "coffee",
+      "title": "Low-Minimum Wholesale Coffee Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale coffee suppliers with low minimums",
+      "description": "Eight U.S. wholesale coffee roasters for small shops and cafes, from no minimum to $150, with terms read on each roaster's own page (Dec 21, 2026).",
+      "summary": "Opening and reorder minimums, bag sizes, turnaround times, payment terms and shipping rules for eight U.S. wholesale coffee roasters.",
+      "query": "wholesale coffee suppliers low minimum",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Der Hoffskeller",
+          "url": "https://hoffskeller.com/wholesale/"
+        },
+        {
+          "name": "Philly Fair Trade Roasters",
+          "url": "https://phillyfairtrade.com/pages/wholesale-for-coffee-shops-cafes"
+        },
+        {
+          "name": "Opportunity Roasters",
+          "url": "https://opportunityroasters.com/wholesale-faq/"
+        },
+        {
+          "name": "Heyday Coffee Co",
+          "url": "https://www.heydaycoffee.com/pages/wholesale-help"
+        },
+        {
+          "name": "Water Street Coffee",
+          "url": "https://waterstreetcoffee.com/pages/wholesale-ordering-policies"
+        },
+        {
+          "name": "Black Ink Coffee Company",
+          "url": "https://blackinkcoffee.com/pages/wholesale-coffee"
+        },
+        {
+          "name": "Cache Coffee & More",
+          "url": "https://www.cachecoffeeandmore.com/wholesale"
+        },
+        {
+          "name": "Berk's Beans",
+          "url": "https://berksbeans.com/wholesale-program/"
         }
       ]
     }
