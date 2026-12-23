@@ -73,6 +73,13 @@
       "hub_title": "Wholesale Coffee Suppliers",
       "description": "U.S. wholesale coffee roasters that sell to small shops, cafes and boutiques, with minimums and terms read from each roaster's own page.",
       "intro": "Specialty coffee drives repeat visits in cafes, gift shops and local markets, and many U.S. roasters sell wholesale with no minimum or a small 5–10 lb or $150 floor. These guides list opening and reorder minimums, bag sizes, payment terms, turnaround times and shipping rules, all read from each roaster's own page and dated."
+    },
+    {
+      "slug": "chocolate",
+      "title": "Chocolate",
+      "hub_title": "Wholesale Chocolate Suppliers",
+      "description": "U.S. wholesale chocolate suppliers and confectioners that sell to small shops, cafes and boutiques, with minimums and terms read from each supplier's own page.",
+      "intro": "Chocolate is a giftable, repeat-purchase line for gift shops, cafes and boutiques, and several U.S. makers sell wholesale with no minimum or a $100–$200 floor. These guides list opening and reorder minimums, case-pack rules, resale documents, payment terms, warm-weather shipping and return rules, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -550,6 +557,53 @@
         {
           "name": "Berk's Beans",
           "url": "https://berksbeans.com/wholesale-program/"
+        }
+      ]
+    },
+    {
+      "slug": "chocolate/low-minimum-wholesale-chocolate-suppliers",
+      "kind": "guide",
+      "category": "chocolate",
+      "title": "Low-Minimum Wholesale Chocolate Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale chocolate suppliers with low minimums",
+      "description": "Eight U.S. wholesale chocolate suppliers for small shops and boutiques, from no minimum to $200, with terms read on each supplier's own page (Dec 22, 2026).",
+      "summary": "Opening and reorder minimums, case packs, payment terms, warm-weather shipping and return rules for eight U.S. wholesale chocolate suppliers.",
+      "query": "wholesale chocolate suppliers low minimum",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Arrowhead Chocolates",
+          "url": "https://arrowheadchocolates.com/pages/wholesale"
+        },
+        {
+          "name": "Divine Chocolate",
+          "url": "https://www.divinechocolateusa.com/pages/wholesale-faqs"
+        },
+        {
+          "name": "MELT Chocolatier",
+          "url": "https://www.meltchocolatier.com/wholesale"
+        },
+        {
+          "name": "Tavernier Chocolates",
+          "url": "https://www.tavernierchocolates.com/wholesale/"
+        },
+        {
+          "name": "Raaka Chocolate",
+          "url": "https://www.raakachocolate.com/pages/draft-wholesale"
+        },
+        {
+          "name": "Cacao Adventures",
+          "url": "https://www.cacaoadventures.com/pages/wholesale-terms"
+        },
+        {
+          "name": "Chocolate Chocolate Chocolate Company",
+          "url": "https://wholesale.chocolatechocolate.com/pages/terms-conditions"
+        },
+        {
+          "name": "William Dean Chocolates",
+          "url": "https://williamdeanchocolates.com/pages/wholesale"
         }
       ]
     }
