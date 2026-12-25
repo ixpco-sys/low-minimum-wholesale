@@ -16,6 +16,7 @@ One row per published page. Newest at the bottom. "Affiliate links" = URLs of af
 | 2026-12-21 | https://ixpco-sys.github.io/low-minimum-wholesale/coffee/low-minimum-wholesale-coffee-suppliers/ | wholesale coffee suppliers low minimum | none |
 | 2026-12-22 | https://ixpco-sys.github.io/low-minimum-wholesale/chocolate/low-minimum-wholesale-chocolate-suppliers/ | wholesale chocolate suppliers low minimum | none |
 | 2026-12-23 | https://ixpco-sys.github.io/low-minimum-wholesale/stationery/low-minimum-wholesale-sticker-suppliers/ | wholesale sticker suppliers low minimum | none |
+| 2026-12-24 | https://ixpco-sys.github.io/low-minimum-wholesale/candles/low-minimum-wholesale-incense-suppliers/ | wholesale incense suppliers low minimum | none |
 
 Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08); `/stationery/` hub (2026-12-09); `/bath-body/` hub (2026-12-13); `/jewelry/` hub (2026-12-14); `/home-decor/` hub (2026-12-15); `/kitchen/` hub (2026-12-16); `/pet/` hub (2026-12-17); `/tea/` hub (2026-12-20); `/coffee/` hub (2026-12-21); `/chocolate/` hub (2026-12-22).
 
