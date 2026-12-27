@@ -80,6 +80,13 @@
       "hub_title": "Wholesale Chocolate Suppliers",
       "description": "U.S. wholesale chocolate suppliers and confectioners that sell to small shops, cafes and boutiques, with minimums and terms read from each supplier's own page.",
       "intro": "Chocolate is a giftable, repeat-purchase line for gift shops, cafes and boutiques, and several U.S. makers sell wholesale with no minimum or a $100–$200 floor. These guides list opening and reorder minimums, case-pack rules, resale documents, payment terms, warm-weather shipping and return rules, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "apparel",
+      "title": "Apparel & accessories",
+      "hub_title": "Wholesale Apparel & Accessories Suppliers",
+      "description": "Wholesale apparel and accessories suppliers that sell to small boutiques and gift shops, with minimums and terms read from each supplier's own page.",
+      "intro": "Socks and other small apparel accessories are giftable, take little shelf space and sell as impulse buys in boutiques and gift shops. These guides list who sells to small retailers, their opening and reorder minimums, pack and style rules, pricing, and payment and shipping terms, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -757,6 +764,49 @@
         {
           "name": "Rocky Mountain Oils",
           "url": "https://www.rockymountainoils.com/pages/wholesale"
+        }
+      ]
+    },
+    {
+      "slug": "apparel/low-minimum-wholesale-sock-suppliers",
+      "kind": "guide",
+      "category": "apparel",
+      "title": "Low-Minimum Wholesale Sock Suppliers (Terms Checked Dec 2026)",
+      "h1": "Wholesale socks with low minimums for boutiques and gift shops",
+      "description": "Seven wholesale sock suppliers for boutiques and gift shops, from a $35 minimum to $400+, with terms read on each supplier's own page (Dec 2026).",
+      "summary": "Opening and reorder minimums, pack rules, pricing, payment and shipping terms for seven wholesale sock suppliers, from Sock Panda to Socksmith.",
+      "query": "wholesale socks low minimum",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Sock Panda",
+          "url": "https://sockpanda.com/pages/sock-panda-wholesale-1"
+        },
+        {
+          "name": "FootClothes",
+          "url": "https://footclothes.com/pages/wholesale"
+        },
+        {
+          "name": "DeadSoxy",
+          "url": "https://deadsoxy.com/pages/wholesale-socks"
+        },
+        {
+          "name": "Sock It to Me",
+          "url": "https://www.sockittome.com/pages/wholesale-information"
+        },
+        {
+          "name": "BestSockDrawer",
+          "url": "https://www.bestsockdrawer.com/en/wholesale/"
+        },
+        {
+          "name": "Blue Q",
+          "url": "https://www.blueq.com/pages/wholesale-faq"
+        },
+        {
+          "name": "Socksmith",
+          "url": "https://www.socksmith.com/blogs/the-stockroom-scoop/wholesale-novelty-socks-guide"
         }
       ]
     }
