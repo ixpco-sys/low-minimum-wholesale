@@ -856,6 +856,53 @@
           "url": "https://setartrading.com/pages/wholesale-terms-conditions"
         }
       ]
+    },
+    {
+      "slug": "stationery/low-minimum-wholesale-notebooks-journals",
+      "kind": "guide",
+      "category": "stationery",
+      "title": "Low-Minimum Wholesale Notebooks & Journals (Dec 2026)",
+      "h1": "Wholesale notebooks and journals with low minimums for small shops",
+      "description": "Eight wholesale notebook and journal suppliers for small shops, from no minimum to $300 opening orders. Terms read on each supplier's own site, Dec 2026.",
+      "summary": "Opening and reorder minimums, per-style quantities, application requirements, payment and shipping terms for eight wholesale notebook and journal suppliers.",
+      "query": "wholesale notebooks low minimum",
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Practical Paper Company",
+          "url": "https://practicalpaperco.com/pages/wholesale-and-bulk-orders"
+        },
+        {
+          "name": "Idlewild Co.",
+          "url": "https://idlewildco.com/pages/wholesale"
+        },
+        {
+          "name": "The Paper Curator",
+          "url": "https://www.thepapercurator.com/wholesale"
+        },
+        {
+          "name": "Sapori Stationery",
+          "url": "https://www.saporistationery.com/pages/wholesale"
+        },
+        {
+          "name": "Word. Notebooks",
+          "url": "https://www.wordnotebooks.com/pages/wholesale-account-guidelines"
+        },
+        {
+          "name": "IceyDesigns",
+          "url": "https://www.iceydesigns.com/pages/wholesale"
+        },
+        {
+          "name": "Appointed",
+          "url": "https://appointed.co/pages/wholesale"
+        },
+        {
+          "name": "Field Notes",
+          "url": "https://fieldnotesbrand.com/retailer-guidelines"
+        }
+      ]
     }
   ]
 }
