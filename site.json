@@ -87,6 +87,13 @@
       "hub_title": "Wholesale Apparel & Accessories Suppliers",
       "description": "Wholesale apparel and accessories suppliers that sell to small boutiques and gift shops, with minimums and terms read from each supplier's own page.",
       "intro": "Socks and other small apparel accessories are giftable, take little shelf space and sell as impulse buys in boutiques and gift shops. These guides list who sells to small retailers, their opening and reorder minimums, pack and style rules, pricing, and payment and shipping terms, all read from each supplier's own page and dated."
+    },
+    {
+      "slug": "puzzles-games",
+      "title": "Puzzles & games",
+      "hub_title": "Wholesale Puzzle & Game Suppliers",
+      "description": "Wholesale jigsaw puzzle and game brands that sell to small gift shops, bookstores and toy stores, with minimums and terms read from each brand's own page.",
+      "intro": "Jigsaw puzzles are giftable, sell year-round and suit bookstores, gift shops, toy stores and museum shops. These guides list which brands sell to small retailers, their opening and reorder minimums, case and per-design rules, pricing, and payment and shipping terms, all read from each brand's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -901,6 +908,49 @@
         {
           "name": "Field Notes",
           "url": "https://fieldnotesbrand.com/retailer-guidelines"
+        }
+      ]
+    },
+    {
+      "slug": "puzzles-games/low-minimum-wholesale-jigsaw-puzzles",
+      "kind": "guide",
+      "category": "puzzles-games",
+      "title": "Low-Minimum Wholesale Jigsaw Puzzles (Dec 2026)",
+      "h1": "Wholesale jigsaw puzzles with low minimums for small shops",
+      "description": "Seven jigsaw puzzle brands that sell wholesale to small shops, from no minimum to 24 puzzles or $250. Terms read on each brand's own site, Dec 2026.",
+      "summary": "Opening and reorder minimums, case and per-design rules, pricing, payment and shipping terms for seven wholesale jigsaw puzzle brands.",
+      "query": "wholesale puzzles low minimum",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Oakland Puzzle Company",
+          "url": "https://oaklandpuzzle.com/pages/wholesale-partners"
+        },
+        {
+          "name": "Very Good Puzzle",
+          "url": "https://verygoodpuzzle.com/pages/wholesale-terms-conditions"
+        },
+        {
+          "name": "White Mountain Puzzles",
+          "url": "https://www.whitemountainpuzzles.com/pages/become-a-retailer"
+        },
+        {
+          "name": "Livuzzle",
+          "url": "https://livuzzle.com/pages/wholesale"
+        },
+        {
+          "name": "Puzzles That Rock",
+          "url": "https://www.puzzlesthatrock.com/pages/purchase-wholesale"
+        },
+        {
+          "name": "Piecework Puzzles",
+          "url": "https://pieceworkpuzzles.com/pages/wholesale"
+        },
+        {
+          "name": "eeBoo",
+          "url": "https://wholesale.eeboo.com/pages/faqs"
         }
       ]
     }

@@ -21,7 +21,8 @@ One row per published page. Newest at the bottom. "Affiliate links" = URLs of af
 | 2026-12-26 | https://ixpco-sys.github.io/low-minimum-wholesale/apparel/low-minimum-wholesale-sock-suppliers/ | wholesale socks low minimum | none |
 | 2026-12-27 | https://ixpco-sys.github.io/low-minimum-wholesale/apparel/low-minimum-wholesale-hat-suppliers/ | wholesale hats low minimum | none |
 | 2026-12-28 | https://ixpco-sys.github.io/low-minimum-wholesale/stationery/low-minimum-wholesale-notebooks-journals/ | wholesale notebooks low minimum | none |
+| 2026-12-30 | https://ixpco-sys.github.io/low-minimum-wholesale/puzzles-games/low-minimum-wholesale-jigsaw-puzzles/ | wholesale puzzles low minimum | none |
 
-Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08); `/stationery/` hub (2026-12-09); `/bath-body/` hub (2026-12-13); `/jewelry/` hub (2026-12-14); `/home-decor/` hub (2026-12-15); `/kitchen/` hub (2026-12-16); `/pet/` hub (2026-12-17); `/tea/` hub (2026-12-20); `/coffee/` hub (2026-12-21); `/chocolate/` hub (2026-12-22); `/apparel/` hub (2026-12-26).
+Support pages (no target query): `/` home, `/candles/` hub, `/about/`, `/affiliate-disclosure/` (all 2026-12-08); `/marketplaces/` hub (2026-12-08); `/stationery/` hub (2026-12-09); `/bath-body/` hub (2026-12-13); `/jewelry/` hub (2026-12-14); `/home-decor/` hub (2026-12-15); `/kitchen/` hub (2026-12-16); `/pet/` hub (2026-12-17); `/tea/` hub (2026-12-20); `/coffee/` hub (2026-12-21); `/chocolate/` hub (2026-12-22); `/apparel/` hub (2026-12-26); `/puzzles-games/` hub (2026-12-30).
 
 Live base URL: https://ixpco-sys.github.io/low-minimum-wholesale (site.json `base_url`).
