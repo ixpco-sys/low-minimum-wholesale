@@ -953,6 +953,45 @@
           "url": "https://wholesale.eeboo.com/pages/faqs"
         }
       ]
+    },
+    {
+      "slug": "puzzles-games/low-minimum-wholesale-board-games",
+      "kind": "guide",
+      "category": "puzzles-games",
+      "title": "Low-Minimum Wholesale Board Games (Dec 2026)",
+      "h1": "Wholesale board games and card games with low minimums for small shops",
+      "description": "Six wholesale board game and card game suppliers for small shops, from no minimum to $300. Terms read on each supplier's own site, Dec 2026.",
+      "summary": "Opening and reorder minimums, case rules, payment and shipping terms for six wholesale board game and card game suppliers.",
+      "query": "wholesale board games low minimum",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Continuum Games",
+          "url": "https://continuumgames.com/pages/wholesale-ordering-for-retailers"
+        },
+        {
+          "name": "MTN Box Games",
+          "url": "https://mtnboxgames.com/pages/wholesale"
+        },
+        {
+          "name": "Spot On Games",
+          "url": "https://www.spotongames.com/pages/wholesale"
+        },
+        {
+          "name": "Fun Squared Games",
+          "url": "https://fsgwholesale.com/pages/order-wholesale"
+        },
+        {
+          "name": "Matr Boomie",
+          "url": "https://wholesale.matrboomie.com/pages/faq"
+        },
+        {
+          "name": "Kikkerland",
+          "url": "https://kikkerland.com/pages/wholesale"
+        }
+      ]
     }
   ]
 }
