@@ -992,6 +992,45 @@
           "url": "https://kikkerland.com/pages/wholesale"
         }
       ]
+    },
+    {
+      "slug": "apparel/low-minimum-wholesale-tote-bags",
+      "kind": "guide",
+      "category": "apparel",
+      "title": "Low-Minimum Wholesale Tote Bags (Jan 2027)",
+      "h1": "Wholesale tote bags with low minimums for small shops",
+      "description": "Six wholesale tote bag suppliers for small shops, from no minimum to $350. Terms read on each supplier's own site, Jan 2027.",
+      "summary": "Opening and reorder minimums, payment and shipping terms for six wholesale tote bag suppliers.",
+      "query": "wholesale tote bags low minimum",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Flour Sack Towels",
+          "url": "https://www.floursacktowels.com/pages/wholesale-cotton-goods-supplier-marys-kitchen-towels"
+        },
+        {
+          "name": "Easyhand Goods Co.",
+          "url": "https://www.easyhandgoods.com/pages/wholesale"
+        },
+        {
+          "name": "Blue Q",
+          "url": "https://www.blueq.com/pages/wholesale-faq"
+        },
+        {
+          "name": "Talking Out Of Turn",
+          "url": "https://talkingoutofturnwholesale.com/pages/terms-amp-conditions"
+        },
+        {
+          "name": "ChicoBag",
+          "url": "https://www.chicobag.com/become-a-retailer"
+        },
+        {
+          "name": "BAGGU",
+          "url": "https://wholesale.baggu.com/wholesale-faq"
+        }
+      ]
     }
   ]
 }
