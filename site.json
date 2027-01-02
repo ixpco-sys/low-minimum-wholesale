@@ -94,6 +94,13 @@
       "hub_title": "Wholesale Puzzle & Game Suppliers",
       "description": "Wholesale jigsaw puzzle and game brands that sell to small gift shops, bookstores and toy stores, with minimums and terms read from each brand's own page.",
       "intro": "Jigsaw puzzles are giftable, sell year-round and suit bookstores, gift shops, toy stores and museum shops. These guides list which brands sell to small retailers, their opening and reorder minimums, case and per-design rules, pricing, and payment and shipping terms, all read from each brand's own page and dated."
+    },
+    {
+      "slug": "toys",
+      "title": "Toys",
+      "hub_title": "Wholesale Toy Suppliers for Small Shops",
+      "description": "Wholesale toy suppliers that sell to small gift shops and toy stores, starting with plush toys, with minimums and terms read from each supplier's own page.",
+      "intro": "Plush toys and stuffed animals are sold by specialty plush makers, bulk toy suppliers and general gift distributors, with different minimums and resale rules. These guides list who sells to small retailers, their opening and reorder minimums, pack rules, and payment and shipping terms, all read from each supplier's own page and dated."
     }
   ],
   "planned_categories": [],
@@ -1029,6 +1036,49 @@
         {
           "name": "BAGGU",
           "url": "https://wholesale.baggu.com/wholesale-faq"
+        }
+      ]
+    },
+    {
+      "slug": "toys/low-minimum-wholesale-plush-toys",
+      "kind": "guide",
+      "category": "toys",
+      "title": "Low-Minimum Wholesale Plush Toys & Stuffed Animals",
+      "h1": "Wholesale plush toys and stuffed animals with low minimums for small shops",
+      "description": "Six direct wholesale plush toy and stuffed animal suppliers, from no minimum to $500, plus Faire. Terms read on each supplier's own site, Jan 2027.",
+      "summary": "Opening and reorder minimums, payment, shipping and resale terms for six direct wholesale plush suppliers and Faire.",
+      "query": "wholesale plush toys low minimum",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "affiliate": [],
+      "items": [
+        {
+          "name": "Toy Barn",
+          "url": "https://www.toybarn.com/faqs/"
+        },
+        {
+          "name": "Kelli's Gifts",
+          "url": "https://www.kellisgifts.com/faq/"
+        },
+        {
+          "name": "Douglas Cuddle Toys",
+          "url": "https://douglascuddletoy.com/for-retailers/"
+        },
+        {
+          "name": "Plush in a Rush",
+          "url": "https://www.plushinarush.com/pages/how-to-order"
+        },
+        {
+          "name": "Bunnies By The Bay",
+          "url": "https://wholesale.bunniesbythebay.com/pages/faq"
+        },
+        {
+          "name": "Mon Ami",
+          "url": "https://wholesale.monami-designs.com/pages/wholesale-terms"
+        },
+        {
+          "name": "Faire",
+          "url": "https://www.faire.com/how-faire-works"
         }
       ]
     }
